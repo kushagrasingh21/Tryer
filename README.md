@@ -192,15 +192,6 @@ npm start
 5. Add environment variable:
    - `VITE_API_BASE_URL=<Render backend URL>/api`
 
-## Screenshots
-
-Add screenshots after deployment:
-
-- Dashboard and analytics
-- Bulk upload workflow
-- Candidate search results
-- Mobile responsive view
-
 ## Future AI Enhancements
 
 - LLM-based resume summarization
